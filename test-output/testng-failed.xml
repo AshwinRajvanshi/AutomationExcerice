@@ -6,6 +6,8 @@
       <class name="Scripts.LoginScript">
         <methods>
           <include name="VerifyPageTitle"/>
+          <include name="CloseBrowser"/>
+          <include name="InIt"/>
         </methods>
       </class> <!-- Scripts.LoginScript -->
     </classes>

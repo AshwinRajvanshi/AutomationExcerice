@@ -9,19 +9,8 @@ import FrameWork.InitializeDriver;
 import Pages.LoginPage;
 
 public class LoginScript extends InitializeDriver {
-	//WebDriver driver;
 	LoginPage loginpage;
 
-	/*
-	 * public LoginScript() { driver = InIt(); loginpage = new LoginPage(driver); }
-	 */
-	@BeforeMethod
-	public void setup() {
-		loginpage = new LoginPage(driver);
-
-	}
-	
-	
 	@Test
 	public void VerifyOpenPage() {
 		driver.get(ConfigReader.getUrl());
@@ -32,7 +21,7 @@ public class LoginScript extends InitializeDriver {
 
 	@Test
 	public void VerifyPageTitle() {
-		driver.get(ConfigReader.getUrl()+"login");
+		driver.get(ConfigReader.getUrl() + "login");
 		String actualTitle = loginpage.LoginPagegetTile();
 		String expectedTitle = "Automation Exercise - Signup / Login";
 		AssertUtil.assertEquals(actualTitle, expectedTitle, "Home page title does not match");
